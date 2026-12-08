@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/zivvotv/release/master/zivvo.png",
     "versions": [
       {
+        "version": "0.9.2.0",
+        "changelog": "Zivvo v0.9.2",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://github.com/zivvotv/release/releases/download/v0.9.2/zivvo-0.9.2.0.zip",
+        "checksum": "865a3c103d150caa35e20a8d6fc0496b",
+        "timestamp": "2026-12-08T13:39:30Z"
+      },
+      {
         "version": "0.9.1.0",
         "changelog": "Zivvo v0.9.1",
         "targetAbi": "12.1.0.0",
